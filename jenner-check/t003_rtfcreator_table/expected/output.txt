@@ -1,0 +1,23 @@
+
+   NAME  SEX
+-------  ---
+Amir     M
+Bethany  F
+Carlos   M
+Diana    F
+Ethan    M
+Fiona    F
+George   M
+Hannah   F
+Ivan     M
+Julia    F
+Kevin    M
+Lily     F
+Marco    M
+Nadia    F
+Oscar    M
+Priya    F
+Quinn    M
+Rosa     F
+Samuel   M
+

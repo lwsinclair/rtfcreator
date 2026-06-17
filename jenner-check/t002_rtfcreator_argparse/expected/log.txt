@@ -1,0 +1,33 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+Local Variables (RTFCREATOR):
+COLNUM 2
+DS sashelp.class
+HEAD_VJUST top
+JUSTLST Left Center
+LINEVAR DUMMY_VAR
+OUTFILE 
+PAGEVAR DUMMY_PAGE
+STYLENAM 
+SYSMACRONAME RTFCREATOR
+TBLFOOT 
+TBLHEAD 
+VARLST name sex
+WIDTHLST 300 150
+NOTE: DATA _null_
+
+---Column:1-----
+VARIABLE=name
+JUSTIFY=Left
+WIDTH=300
+---Column:2-----
+VARIABLE=sex
+JUSTIFY=Center
+WIDTH=150
+
+NOTE: Wrote _null_ (0 rows, 0 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

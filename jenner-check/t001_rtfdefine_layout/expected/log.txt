@@ -1,0 +1,32 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+Page style: PORTRAIT - A4 -Margin is Left2.5cm Right-Top-Bottom-1.0cm
+Create style -- STUDY_RTF - template style
+NOTE: Option PAPERSIZE changed to A4.
+NOTE: Option ORIENTATION changed to PORTRAIT.
+NOTE: Option LEFTMARGIN changed to 2.5.
+NOTE: PROC TEMPLATE 0 template(s)
+
+NOTE: STYLE template 'study_rtf' has been stored (0 elements).
+NOTE:   Parent: Styles.rtf
+Page style: LANDSCAPE - A4 -Margin is Top2.5cm Left-Right-Bottom-1.0cm
+Create style -- STUDY_RTF - template style
+NOTE: Option PAPERSIZE changed to A4.
+NOTE: Option ORIENTATION changed to LANDSCAPE.
+NOTE: Option TOPMARGIN changed to 2.5.
+NOTE: PROC TEMPLATE 0 template(s)
+
+NOTE: STYLE template 'study_rtf' has been stored (0 elements).
+NOTE:   Parent: Styles.rtf
+WARNING: Parameter LAYOUT is not "LANDSCAPE" or "PORTRAIT". Create layout is PORTRAIT
+Page style: PORTRAIT - A4 -Margin is Left2.5cm Right-Top-Bottom-1.0cm
+Create style -- STUDY_RTF - template style
+NOTE: Option PAPERSIZE changed to A4.
+NOTE: Option ORIENTATION changed to PORTRAIT.
+NOTE: Option LEFTMARGIN changed to 2.5.
+NOTE: PROC TEMPLATE 0 template(s)
+
+NOTE: STYLE template 'study_rtf' has been stored (0 elements).
+NOTE:   Parent: Styles.rtf

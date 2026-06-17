@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T23:57:21Z",
+  "_captured_run_id": "r_019ed802a092784083b1e8a7e31084a6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Page style: PORTRAIT - A4 -Margin is Left2.5cm Right-Top-Bottom-1.0cm",
+    "Page style: LANDSCAPE - A4 -Margin is Top2.5cm Left-Right-Bottom-1.0cm",
+    "NOTE: Option ORIENTATION changed to LANDSCAPE.",
+    "WARNING: Parameter LAYOUT is not \"LANDSCAPE\" or \"PORTRAIT\". Create layout is PORTRAIT"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

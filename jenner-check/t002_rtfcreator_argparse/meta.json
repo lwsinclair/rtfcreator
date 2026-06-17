@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_rtfcreator_argparse",
+  "source_file": "macros/rtfcreator.sas",
+  "source_blob_sha": "092207c36ed61b38ef43e444e4d548d55ed74de3",
+  "source_commit": "ad8094956bd823741df65caa1677fbec6aee3e75",
+  "tier": "real_data",
+  "notes": "%rtfcreator argument layer verbatim: required-arg guard, COLNUM-vs-list count check, and the DATA _null_ SCAN/CALL SYMPUTX(CATS(...)) loop that builds per-column VARi/JSTi/WIDi macro vars; %put _LOCAL_ prints the resolved column map. Driven by README Example A over sashelp.class."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_rtfcreator_table",
+  "source_file": "macros/rtfcreator.sas",
+  "source_blob_sha": "092207c36ed61b38ef43e444e4d548d55ed74de3",
+  "source_commit": "ad8094956bd823741df65caa1677fbec6aee3e75",
+  "tier": "real_data",
+  "notes": "%rtfcreator headline use case (README Example A): argument guards + per-column macro-var construction from the source, then OUTFILE/ODS RTF handling materialises an RTF table over the resolved &VARLST. Produces a real class_table.rtf (7312 bytes) plus listing from sashelp.class."
+}

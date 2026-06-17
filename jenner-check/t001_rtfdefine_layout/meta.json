@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_rtfdefine_layout",
+  "source_file": "macros/rtfddefine.sas",
+  "source_blob_sha": "8ded89973eac6517410f875b27690953f44b7722",
+  "source_commit": "ad8094956bd823741df65caa1677fbec6aee3e75",
+  "tier": "real_data",
+  "notes": "%rtfdefine page-layout resolution: PORTRAIT/LANDSCAPE/invalid-fallback branching, the OPTIONS each branch sets, and the WARNING for an invalid LAYOUT value. PROC TEMPLATE DEFINE STYLE kept in no-slash form so the macro defines its style and runs end to end. No external data."
+}
